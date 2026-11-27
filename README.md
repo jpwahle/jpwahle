@@ -29,22 +29,23 @@
 
 ## Selected papers
 
-**[Risky Business: Measuring The Faithfulness-Safety Tension](https://aclanthology.org/2026.emnlp-main.1176/)** · *EMNLP 2026*  
-Tests when reasoning models follow their own reasoning traces, even when those traces lead to unsafe decisions.
+### AI safety and spatial reasoning
 
-**[Voting or Consensus? Decision-Making in Multi-Agent Debate](https://aclanthology.org/2025.findings-acl.606/)** · *Findings of ACL 2025*  
-Across seven decision rules, voting worked best on reasoning tasks and consensus worked best on knowledge tasks.
+**[Risky Business: Measuring The Faithfulness-Safety Tension](https://aclanthology.org/2026.emnlp-main.1176/)** · *EMNLP 2026*  
+Measures how closely models follow their reasoning traces and whether they reject unsafe steps.
+
+**[SPaRC: A Spatial Pathfinding Reasoning Challenge](https://aclanthology.org/2025.emnlp-main.526/)** · *EMNLP 2025*  
+A benchmark of 1,000 grid puzzles tests whether models can plan a path while following arithmetic and geometric rules.
+
+**[TrojanStego: Your Language Model Can Secretly Be A Steganographic Privacy Leaking Agent](https://aclanthology.org/2025.emnlp-main.1386/)** · *EMNLP 2025*  
+Shows that a compromised language model can leak confidential information through ordinary-looking replies.
+
+### Award-winning papers
 
 **[BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages](https://aclanthology.org/2025.acl-long.436/)** · *ACL 2025 · Best Resource Paper*  
 Fluent speakers annotated emotions in 28 languages, many of them underrepresented in NLP datasets.
 
 **[SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection](https://aclanthology.org/2025.semeval-1.327/)** · *SemEval 2025 · Best Task Award*  
 A shared task covering more than 30 languages tested whether systems could identify emotions and estimate their intensity.
-
-**[Paraphrase Types Elicit Prompt Engineering Capabilities](https://aclanthology.org/2024.emnlp-main.617/)** · *EMNLP 2024*  
-Across 120 tasks, changing a prompt’s vocabulary or word forms improved performance for some models.
-
-**[How Large Language Models are Transforming Machine-Paraphrase Plagiarism](https://aclanthology.org/2022.emnlp-main.62/)** · *EMNLP 2022*  
-In a study with 105 participants, readers distinguished machine paraphrases from original writing with 53% accuracy.
 
 [Full publication list](https://jpwahle.com/#pub)
