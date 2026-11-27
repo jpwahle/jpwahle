@@ -22,29 +22,7 @@
   Metadata extraction and BibTeX generation for research papers.
 </p>
 
-### Everyday apps
-
 <p>
   <img src="images/projects/apple-mail-ai.png" width="32" height="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://jpwahle.github.io/apple-mail-ai-plugin/">Apple Mail AI Plugin</a></strong><br>
   AI-assisted email replies directly inside Apple Mail.
-</p>
-
-<p>
-  <img src="images/projects/swipephotos.png" width="32" height="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://www.swipephotos.com/">SwipePhotos</a></strong><br>
-  Swipe to keep your best photos and clear the rest.
-</p>
-
-<p>
-  <img src="images/projects/bloatless.png" width="32" height="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://www.bloatless.app/">Bloatless</a></strong><br>
-  Meal and symptom tracking to understand bloating patterns.
-</p>
-
-<p>
-  <img src="images/projects/supplement-prices.svg" width="32" height="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://www.supplementprice.app/">Supplement Prices</a></strong><br>
-  Supplement prices compared by active ingredient.
-</p>
-
-<p>
-  <img src="images/projects/office-squats.png" width="32" height="32" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://officesquats.app/">OfficeSquats</a></strong><br>
-  Squat breaks with automatic rep counting.
 </p>
